@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Poppins", sans-serif;
+}
+
+.main {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e3f2fd;
+}
+.main .piano {
+  width: 80%;
+  border-radius: 1.5rem;
+  padding: 2.2rem 2.5rem;
+  background-color: #141414;
+}
+.main .piano header {
+  color: #b2b2b2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.main .piano header h2 {
+  font-size: 1.6rem;
+}
+.main .piano header .right {
+  display: flex;
+  align-items: center;
+}
+.main .piano header .right span {
+  font-weight: 500;
+  margin-right: 1rem;
+  font-size: 1.19rem;
+}
+.main .piano header .vol-slider {
+  accent-color: #fff;
+}
+.main .piano header .checkbox input {
+  width: 3.5rem;
+  height: 2rem;
+  cursor: pointer;
+  border-radius: 2rem;
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  background-color: #4b4b4b;
+  position: relative;
+  outline: none;
+}
+.main .piano header .checkbox input::before {
+  content: "";
+  height: 20px;
+  width: 20px;
+  top: 50%;
+  left: 0.1rem;
+  position: absolute;
+  background-color: #8c8c8c;
+  border-radius: inherit;
+  transform: translateY(-50%);
+  transition: all 0.3s ease;
+}
+.main .piano header .checkbox input:checked::before {
+  left: 35px;
+  background: #fff;
+}
+.main .piano .piano-keys {
+  display: flex;
+  margin-top: 40px;
+}
+.main .piano .piano-keys .key {
+  list-style: none;
+  color: #a2a2a2;
+  position: relative;
+  text-transform: uppercase;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.main .piano .piano-keys .key.hide span {
+  display: none;
+}
+.main .piano .piano-keys .white {
+  width: 80%;
+  height: 40vh;
+  border-radius: 8px;
+  background: linear-gradient(#fff 96%, #eee 4%);
+  border: 2px solid #000;
+}
+.main .piano .piano-keys .white.active {
+  box-shadow: inset -5px 5px 20px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(to bottom, #fff 0%, #eee 100%);
+}
+.main .piano .piano-keys .black {
+  width: 30%;
+  height: 25vh;
+  margin: 0 -22px 0 -22px;
+  z-index: 2;
+  border-radius: 0 0 5px 5px;
+  background: linear-gradient(#333, #000);
+}
+.main .piano .piano-keys .black.active {
+  box-shadow: inset -5px 5px 10px rgba(255, 255, 255, 0.1);
+  background: linear-gradient(to bottom, #000, #434343);
+}
+.main .piano .piano-keys span {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 1.5rem;
+}/*# sourceMappingURL=style.css.map */
